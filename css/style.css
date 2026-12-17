@@ -1,0 +1,91 @@
+*{
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;    
+}
+
+
+/* ------------ youtube.com/CodeExplained ------------ */
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------ container ------------ */
+.container{
+    width: 600px;
+    padding:10px;
+    gap: 20px;
+    padding: 10px;
+    perspective: 1000px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    flex-direction: column;
+
+    
+}
+.search,.input{
+    width: 100%;
+    
+}
+#search, input , button{
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    margin: 5px ;
+    padding:  10px;
+    width: 80%;
+    translate: 2s line;
+
+} 
+#search,input{
+    background-color: #aaa;
+
+}
+input:focus{
+    transform: scaleX(1.1);
+}
+button{
+    width: 83%;
+    background-color: rgb(136, 74, 162);
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(151, 23, 206);
+    letter-spacing: 1.5px;
+}
+
+.output{
+    width: 100%;
+}
+
+table{
+    text-align: center;
+    color: #aaa;
+    margin: auto;
+    background-color:#444 ;
+    padding: 10px 0;
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+}
+
+
+table th{
+    text-transform: uppercase;
+}
+th,dt{
+    padding: 5px;
+}
+
+.search{
+    width: 100%;
+}
+#search{
+    width: 83%;
+}
